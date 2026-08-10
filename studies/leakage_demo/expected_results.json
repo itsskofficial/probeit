@@ -1,0 +1,25 @@
+{
+  "study": "leakage_demo",
+  "model": "synthetic",
+  "revision": "main",
+  "note": "Regenerate with: python scripts/record_expectations.py studies/leakage_demo",
+  "recorded_on": {
+    "python": "3.12.9",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.2.6"
+  },
+  "tolerance": 0.02,
+  "expected": {
+    "audit.legacy_peak": 0.695,
+    "audit.corrected_peak": 0.525,
+    "audit.leak": 0.17,
+    "audit.control_peak": 0.6,
+    "audit.peak_selectivity": -0.0525,
+    "cka.values.class_1.0": 0.317064,
+    "cka.values.class_1.5": 0.390192,
+    "cka.null_mean.class_1.5": 0.096338,
+    "cka.q_values.class_1.5": 0.000999,
+    "rsa.correlations.label_identity.0": 0.021784,
+    "rsa.q_values.label_identity.0": 0.001996
+  }
+}

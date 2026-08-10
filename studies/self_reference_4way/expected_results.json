@@ -1,0 +1,42 @@
+{
+  "study": "self_reference_4way",
+  "model": "gpt2",
+  "revision": "main",
+  "note": "Regenerate with: python scripts/record_expectations.py studies/self_reference_4way",
+  "recorded_on": {
+    "python": "3.12.9",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.2.6"
+  },
+  "tolerance": 0.01,
+  "expected": {
+    "audit.legacy_peak": 0.91875,
+    "audit.corrected_peak": 0.9375,
+    "audit.leak": -0.01875,
+    "audit.control_peak": 0.61875,
+    "audit.peak_selectivity": 0.38125,
+    "cka.values.human.0": 0.925746,
+    "cka.values.human.11": 0.859534,
+    "cka.null_mean.human.11": 0.040552,
+    "cka.q_values.human.11": 0.000999,
+    "cka.values.ai.0": 0.872862,
+    "cka.values.ai.11": 0.832375,
+    "cka.null_mean.ai.11": 0.040463,
+    "cka.q_values.ai.11": 0.000999,
+    "cka.values.object.0": 0.731908,
+    "cka.values.object.11": 0.470027,
+    "cka.null_mean.object.11": 0.044684,
+    "cka.q_values.object.11": 0.005994,
+    "rsa.correlations.higher_order.0": 0.160478,
+    "rsa.q_values.higher_order.0": 0.000545,
+    "rsa.correlations.agent.0": 0.353201,
+    "rsa.q_values.agent.0": 0.0005,
+    "rsa.correlations.self_vs_human.0": 0.117787,
+    "rsa.q_values.self_vs_human.0": 0.000545,
+    "rsa.correlations.label_identity.0": 0.224782,
+    "rsa.q_values.label_identity.0": 0.0005,
+    "projection.silhouette.11": 0.0603,
+    "projection.null_mean.11": -0.017215,
+    "projection.q_values.11": 0.000999
+  }
+}

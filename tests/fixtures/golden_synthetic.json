@@ -1,0 +1,28 @@
+{
+  "note": "Regenerate with: python scripts/record_goldens.py",
+  "recorded_on": {
+    "python": "3.12.9",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.1"
+  },
+  "fixture": "probeit.data.synthetic.contrast(seed=42)",
+  "values": {
+    "probe.accuracy.0": 0.575,
+    "probe.accuracy.3": 0.82,
+    "probe.peak_accuracy": 0.82,
+    "probe.selectivity.3": 0.18999999999999984,
+    "probe.balanced_accuracy.0": 0.575,
+    "audit.legacy_peak": 0.835,
+    "audit.corrected_peak": 0.82,
+    "audit.leak": 0.015000000000000013,
+    "audit.control_peak": 0.6300000000000001,
+    "cka.linear.class_1.0": 0.1813235086918647,
+    "cka.linear.class_1.3": 0.17204358132186287,
+    "cka.debiased.class_1.3": -0.0205249084018872,
+    "rsa.label_identity.r.3": 0.21026476188407114,
+    "rsa.label_identity.p.3": 0.001996007984031936,
+    "projection.silhouette.3": 0.07968435120315263,
+    "projection.explained.3": 0.15620838328960798
+  }
+}
